@@ -9,3 +9,21 @@ __pycache__/
 # Entornos virtuales (por si acaso)
 env/
 venv/
+
+# Instruccion para Gate
+# Ignorar el entorno virtual
+venv/
+.venv/
+env/
+
+# Ignorar la base de datos local y archivos de entrenamiento
+*.db
+*.yml
+etiquetas_usuarios.txt
+
+# Ignorar la carpeta con las fotos del entrenamiento
+dataset/
+
+# Cache de Python
+__pycache__/
+*.pyc
